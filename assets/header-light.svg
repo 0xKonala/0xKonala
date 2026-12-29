@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="180" viewBox="0 0 880 180" role="img" aria-label="Konala (@ProjetNice) - Systems, Desktop and Developer Tooling">
+  <defs>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f6f8fa" />
+    </linearGradient>
+    <pattern id="gridLight" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#e5e7eb" stroke-width="0.6" opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="179" rx="12" fill="url(#bgLight)" stroke="#d0d7de" stroke-width="1" />
+
+  <!-- Subtle right-side geometric wireframe accent -->
+  <rect x="610" y="1" width="269" height="178" rx="12" fill="url(#gridLight)" />
+  <g fill="none" stroke="#cbd5e1" stroke-width="1" opacity="0.85">
+    <rect x="676" y="34" width="154" height="96" rx="8" />
+    <line x1="676" y1="54" x2="830" y2="54" />
+    <rect x="692" y="68" width="52" height="10" rx="2" fill="#e2e8f0" stroke="none" />
+    <rect x="692" y="86" width="96" height="6" rx="2" fill="#e2e8f0" stroke="none" opacity="0.7" />
+    <rect x="692" y="99" width="76" height="6" rx="2" fill="#e2e8f0" stroke="none" opacity="0.5" />
+  </g>
+  <circle cx="690" cy="44" r="2.5" fill="#94a3b8" opacity="0.7" />
+  <circle cx="700" cy="44" r="2.5" fill="#94a3b8" opacity="0.45" />
+  <circle cx="710" cy="44" r="2.5" fill="#94a3b8" opacity="0.25" />
+
+  <!-- Top-left monospace status line -->
+  <circle cx="42" cy="36" r="4" fill="#2563eb" />
+  <text x="54" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#57606a" letter-spacing="0.2">~/ProjetNice</text>
+
+  <!-- Main identity -->
+  <text x="38" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#1f2328" letter-spacing="-0.8">Konala</text>
+  <text x="171" y="86" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="400" fill="#656d76">@ProjetNice</text>
+
+  <!-- Concise tagline -->
+  <text x="39" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#4b5563" letter-spacing="0.2">Systems  ·  Desktop  ·  Developer Tooling  ·  Open Source</text>
+
+  <!-- Hairline divider & bottom stack line -->
+  <line x1="38" y1="138" x2="620" y2="138" stroke="#e5e7eb" stroke-width="1" />
+  <text x="39" y="159" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#656d76" letter-spacing="0.3">Windows / Win32  ·  .NET / Avalonia  ·  C++20  ·  Python</text>
+</svg>
